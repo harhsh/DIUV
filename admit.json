@@ -1,0 +1,29 @@
+[
+  {
+    "title": "SSC Admit Cards",
+    "desc": "Download region-wise admit cards",
+    "link": "https://ssc.gov.in",
+    "keywords": [
+      "ssc",
+      "admit"
+    ]
+  },
+  {
+    "title": "Railway Admit Cards",
+    "desc": "RRB admit and exam city",
+    "link": "https://www.rrbcdg.gov.in",
+    "keywords": [
+      "rrb",
+      "admit"
+    ]
+  },
+  {
+    "title": "UPSC e-Admit Card",
+    "desc": "Download e-admit",
+    "link": "https://upsconline.nic.in/eadmitcard",
+    "keywords": [
+      "upsc",
+      "admit"
+    ]
+  }
+]

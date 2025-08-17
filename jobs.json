@@ -1,0 +1,28 @@
+[
+  {
+    "title": "SSC Latest Recruitments",
+    "desc": "CGL, CHSL, GD, etc.",
+    "link": "https://ssc.gov.in",
+    "keywords": [
+      "ssc",
+      "recruitment"
+    ]
+  },
+  {
+    "title": "Railway Recruitment (RRB)",
+    "desc": "RRB notifications and apply",
+    "link": "https://www.rrbcdg.gov.in",
+    "keywords": [
+      "rrb",
+      "railway"
+    ]
+  },
+  {
+    "title": "UPSC Exams",
+    "desc": "Civil Services & other posts",
+    "link": "https://upsc.gov.in",
+    "keywords": [
+      "upsc"
+    ]
+  }
+]

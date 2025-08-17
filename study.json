@@ -1,0 +1,31 @@
+[
+  {
+    "course": "UPSC CSE",
+    "subject": "इतिहास",
+    "title": "Ancient India Notes (PDF)",
+    "pdf": "https://example.com/ancient_india.pdf",
+    "keywords": [
+      "history",
+      "ancient"
+    ]
+  },
+  {
+    "course": "UPSC CSE",
+    "subject": "अर्थव्यवस्था",
+    "title": "Indian Economy Basics (PDF)",
+    "pdf": "https://example.com/economy_basics.pdf",
+    "keywords": [
+      "economy"
+    ]
+  },
+  {
+    "course": "Railway",
+    "subject": "General Science",
+    "title": "Physics Quick Revision",
+    "pdf": "https://example.com/phy_quick.pdf",
+    "keywords": [
+      "railway",
+      "science"
+    ]
+  }
+]

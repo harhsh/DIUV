@@ -1,0 +1,36 @@
+[
+  {
+    "title": "PM-Kisan",
+    "desc": "Installments status, register farmer",
+    "link": "https://pmkisan.gov.in",
+    "keywords": [
+      "pmkisan",
+      "kisan"
+    ]
+  },
+  {
+    "title": "Ayushman Bharat (PM-JAY)",
+    "desc": "Check eligibility, e-card download",
+    "link": "https://pmjay.gov.in",
+    "keywords": [
+      "pmjay",
+      "ayushman"
+    ]
+  },
+  {
+    "title": "e-SHRAM",
+    "desc": "Register unorganized workers",
+    "link": "https://eshram.gov.in",
+    "keywords": [
+      "eshram"
+    ]
+  },
+  {
+    "title": "PM SVANidhi",
+    "desc": "Street vendors loan scheme",
+    "link": "https://pmsvanidhi.mohua.gov.in",
+    "keywords": [
+      "svanidhi"
+    ]
+  }
+]

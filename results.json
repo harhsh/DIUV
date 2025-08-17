@@ -1,0 +1,29 @@
+[
+  {
+    "title": "SSC Results",
+    "desc": "Check latest results",
+    "link": "https://ssc.gov.in",
+    "keywords": [
+      "ssc",
+      "result"
+    ]
+  },
+  {
+    "title": "RRB Results",
+    "desc": "RRB region-wise results",
+    "link": "https://www.rrbcdg.gov.in",
+    "keywords": [
+      "rrb",
+      "result"
+    ]
+  },
+  {
+    "title": "UPSC Results",
+    "desc": "Final/Pre/Mains results",
+    "link": "https://upsc.gov.in",
+    "keywords": [
+      "upsc",
+      "result"
+    ]
+  }
+]

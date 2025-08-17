@@ -1,0 +1,13 @@
+[
+  {
+    "title": "New Service: Driving License Apply",
+    "desc": "अब ड्राइविंग लाइसेंस सेवा उपलब्ध।",
+    "image": "assets/banner1.svg",
+    "link": "https://parivahan.gov.in"
+  },
+  {
+    "title": "Offer: Passport Appointment Help",
+    "desc": "पासपोर्ट आवेदन सहायता—शुल्क लागू।",
+    "image": "assets/banner2.svg"
+  }
+]

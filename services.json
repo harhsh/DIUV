@@ -1,0 +1,61 @@
+[
+  {
+    "title": "Aadhaar Services (UIDAI)",
+    "desc": "Update, Download e-Aadhaar, Appointment",
+    "link": "https://uidai.gov.in",
+    "keywords": [
+      "aadhar",
+      "aadhaar",
+      "uidai",
+      "update",
+      "download"
+    ]
+  },
+  {
+    "title": "PAN Card Apply (NSDL)",
+    "desc": "New PAN / Update / Track Status",
+    "link": "https://www.onlineservices.nsdl.com/paam/endUserRegisterContact.html",
+    "alt": "https://www.pan.utiitsl.com",
+    "keywords": [
+      "pan",
+      "nsdl",
+      "uti"
+    ]
+  },
+  {
+    "title": "Passport Seva",
+    "desc": "Apply Passport, Police Verification, Appointment",
+    "link": "https://www.passportindia.gov.in",
+    "keywords": [
+      "passport"
+    ]
+  },
+  {
+    "title": "FASTag Recharge",
+    "desc": "Recharge/Buy FASTag",
+    "link": "https://www.nhai.gov.in/fastag",
+    "keywords": [
+      "fastag",
+      "toll"
+    ]
+  },
+  {
+    "title": "Electricity Bill (CS, etc.)",
+    "desc": "View/Pay Electricity Bills",
+    "link": "https://www.bharatbillpay.com/",
+    "keywords": [
+      "electricity",
+      "bill"
+    ]
+  },
+  {
+    "title": "Railway Ticket (IRCTC)",
+    "desc": "Book train tickets on official IRCTC",
+    "link": "https://www.irctc.co.in",
+    "keywords": [
+      "railway",
+      "train",
+      "irctc"
+    ]
+  }
+]

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harsha – Harsh Online Khamtara</title>
+  <meta name="description" content="Harsh Online Khamtara — सभी प्रकार की डिजिटल सेवाएं, सरकारी योजनाएँ, नौकरियाँ, एडमिट कार्ड व परिणाम एक ही स्थान पर।">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#ff6a00"/>
+  <link rel="icon" href="icons/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <!-- Welcome Splash -->
+  <div id="welcome" class="welcome active" aria-hidden="true">
+    <div class="wcard">
+      <span class="badge">Welcome</span>
+      <img src="assets/logo.svg" alt="Harsha Logo">
+      <h2>Harsha App में आपका स्वागत है</h2>
+      <p class="muted">यहाँ आपको सभी डिजिटल सेवाएँ, सरकारी योजनाएँ, नौकरी अपडेट, स्टडी मटेरियल और बहुत कुछ मिलेगा।</p>
+      <div style="margin-top:12px">
+        <button class="btn btn-primary" onclick="dismissWelcome()">Enter App</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner container">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="Harsha">
+        <div>
+          <h1>Harsh Online Khamtara</h1>
+          <small>फोन: <span class="phone">7722915520</span></small>
+        </div>
+      </div>
+      <div>
+        <a class="btn btn-outline" href="#" onclick="installPWA(event)">Install App</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Search -->
+    <div class="searchbar">
+      <input id="search" type="search" placeholder="खोजें: सेवा, योजना, नौकरी, एडमिट कार्ड, परिणाम, स्टडी... (उदा. PAN, PM-Kisan, Railway)" aria-label="Search">
+      <button onclick="doSearch()">Search</button>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs" role="tablist" aria-label="Sections">
+      <div class="tab active" data-section="services" onclick="switchSection(event)">डिजिटल सेवाएँ</div>
+      <div class="tab" data-section="schemes" onclick="switchSection(event)">सरकारी योजनाएँ</div>
+      <div class="tab" data-section="jobs" onclick="switchSection(event)">नौकरियाँ</div>
+      <div class="tab" data-section="admit" onclick="switchSection(event)">Admit Card</div>
+      <div class="tab" data-section="results" onclick="switchSection(event)">Results</div>
+      <div class="tab" data-section="study" onclick="switchSection(event)">Study Material</div>
+      <div class="tab" data-section="posters" onclick="switchSection(event)">पोस्टर्स/अपडेट</div>
+    </div>
+
+    <!-- Dynamic Sections -->
+    <section id="services" class="section">
+      <div class="section-title">
+        <h2>लोकप्रिय डिजिटल सेवाएँ</h2>
+        <span class="muted">Direct Apply Links</span>
+      </div>
+      <div id="grid-services" class="grid"></div>
+    </section>
+
+    <section id="schemes" class="section hide">
+      <div class="section-title">
+        <h2>सभी सरकारी योजनाएँ</h2>
+        <span class="muted">Direct Official Portals</span>
+      </div>
+      <div id="grid-schemes" class="grid"></div>
+    </section>
+
+    <section id="jobs" class="section hide">
+      <div class="section-title">
+        <h2>लेटेस्ट सरकारी नौकरियाँ</h2>
+        <span class="muted">Apply Now</span>
+      </div>
+      <div id="grid-jobs" class="grid"></div>
+    </section>
+
+    <section id="admit" class="section hide">
+      <div class="section-title">
+        <h2>Admit Cards</h2>
+        <span class="muted">Download Direct</span>
+      </div>
+      <div id="grid-admit" class="grid"></div>
+    </section>
+
+    <section id="results" class="section hide">
+      <div class="section-title">
+        <h2>Results</h2>
+        <span class="muted">Check Scores/Selections</span>
+      </div>
+      <div id="grid-results" class="grid"></div>
+    </section>
+
+    <section id="study" class="section hide">
+      <div class="section-title">
+        <h2>Study Material</h2>
+        <span class="muted">Course-wise PDFs/Notes</span>
+      </div>
+      <div class="controls">
+        <select id="courseFilter">
+          <option value="">All Courses</option>
+        </select>
+        <select id="subjectFilter">
+          <option value="">All Subjects</option>
+        </select>
+      </div>
+      <div id="grid-study" class="grid"></div>
+    </section>
+
+    <section id="posters" class="section hide">
+      <div class="section-title">
+        <h2>इमेजेस/पोस्टर्स/अपडेट</h2>
+        <span class="muted">Promotions & Notices</span>
+      </div>
+      <div id="grid-posters" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Harsh Online Khamtara • All rights reserved.
+  </footer>
+
+  <!-- Floating Chat -->
+  <div class="chat-fab" title="Quick Chat" onclick="toggleChat()">💬</div>
+  <div id="chatbox" class="chatbox" aria-live="polite">
+    <div class="chat-head">Harsha Auto-Reply</div>
+    <div class="chat-body" id="chatBody">
+      <div class="msg bot">नमस्ते! मैं कैसे मदद कर सकता/सकती हूँ?</div>
+    </div>
+    <div class="chat-input">
+      <input id="chatInput" placeholder="लिखें: PAN, Aadhar, Job, Result, PM-Kisan...">
+      <button onclick="sendChat()">Send</button>
+    </div>
+  </div>
+</body>
+</html>
